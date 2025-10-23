@@ -1,0 +1,17 @@
+{
+  "appTitle": "Language Studio",
+  "appFooter": "Language Studio",
+  "selectLanguage": "Select language",
+  "addVideo": "Add video",
+  "videoTitle": "Video title",
+  "videoUrl": "YouTube URL (share or embed link)",
+  "submit": "Add",
+  "noVideos": "No videos for this language yet.",
+  "languageAdded": "Language saved",
+  "delete": "Delete",
+  "uploadedByYou": "Uploaded by you",
+  "testYourSkills": "Test Your Skills",
+  "yourScore": "Your Score",
+  "noQuestionsAvailable": "No test questions available."
+}
+

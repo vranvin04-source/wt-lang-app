@@ -1,0 +1,16 @@
+{
+  "appTitle": "Estudio de Idiomas",
+  "appFooter": "Estudio de Idiomas",
+  "selectLanguage": "Seleccionar idioma",
+  "addVideo": "Agregar video",
+  "videoTitle": "Título del video",
+  "videoUrl": "URL de YouTube (compartir o embeber)",
+  "submit": "Agregar",
+  "noVideos": "Aún no hay videos para este idioma.",
+  "languageAdded": "Idioma guardado",
+  "delete": "Eliminar",
+  "uploadedByYou": "Subido por ti",
+  "testYourSkills": "Test Your Skills",
+  "yourScore": "Your Score",
+  "noQuestionsAvailable": "No test questions available."
+}

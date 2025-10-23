@@ -1,0 +1,16 @@
+{
+  "appTitle": "Apprentissage des Langues",
+  "appFooter": "Apprentissage des Langues",
+  "selectLanguage": "Choisir une langue",
+  "addVideo": "Ajouter une vidéo",
+  "videoTitle": "Titre de la vidéo",
+  "videoUrl": "URL YouTube (partager ou intégrer)",
+  "submit": "Ajouter",
+  "noVideos": "Aucune vidéo disponible pour cette langue.",
+  "languageAdded": "Langue enregistrée",
+  "delete": "Supprimer",
+  "uploadedByYou": "Téléchargé par vous",
+  "testYourSkills": "Test Your Skills",
+  "yourScore": "Your Score",
+  "noQuestionsAvailable": "No test questions available."
+}

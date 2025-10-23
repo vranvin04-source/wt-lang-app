@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap');
+
+
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #a1b9d1;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-weight: 900;
+  font-size: 2.2rem;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.app-main > section {
+  margin-bottom: 32px;
+}
+
+
+.card {
+  background: white;
+  padding: 24px 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(38, 61, 112, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 15px 30px rgba(38, 61, 112, 0.18);
+}
+
+
+.add-video-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.add-video-form label {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #444d6e;
+  display: flex;
+  flex-direction: column;
+}
+
+.add-video-form input {
+  margin-top: 8px;
+  padding: 14px 16px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 10px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(145deg, #f0f3ff, #d9e4ff);
+  transition: box-shadow 0.3s ease, background 0.3s ease;
+  outline-offset: 3px;
+}
+
+.add-video-form input:focus {
+  background: #e6f0ff;
+  box-shadow: 0 0 8px 2px #2575fc;
+  outline: none;
+}
+
+
+.btn-primary {
+  align-self: flex-end;
+  padding: 14px 28px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: white;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(101, 53, 204, 0.3);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #3b0a99, #1a54d8);
+  box-shadow: 0 12px 30px rgba(59, 10, 153, 0.5);
+}
+
+
+.videos-section h2,
+.test-section h2,
+.add-video-section h2 {
+  margin-bottom: 18px;
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: #334175;
+  border-bottom: 3px solid #6a11cb;
+  padding-bottom: 8px;
+  letter-spacing: 0.02em;
+}
+
+
+@media (max-width: 600px) {
+  .app-container {
+    padding: 15px;
+    margin: 20px 10px;
+  }
+  
+  .btn-primary {
+    width: 100%;
+    text-align: center;
+  }
+}

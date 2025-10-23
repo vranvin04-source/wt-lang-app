@@ -1,0 +1,16 @@
+{
+  "appTitle": "Sprachen Lernen",
+  "appFooter": "Sprachen Lernen",
+  "selectLanguage": "Sprache auswählen",
+  "addVideo": "Video hinzufügen",
+  "videoTitle": "Videotitel",
+  "videoUrl": "YouTube-URL (teilen oder einbetten)",
+  "submit": "Hinzufügen",
+  "noVideos": "Für diese Sprache sind noch keine Videos verfügbar.",
+  "languageAdded": "Sprache gespeichert",
+  "delete": "Löschen",
+  "uploadedByYou": "Von dir hochgeladen",
+  "testYourSkills": "Test Your Skills",
+  "yourScore": "Your Score",
+  "noQuestionsAvailable": "No test questions available."
+}
